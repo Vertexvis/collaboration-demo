@@ -1,4 +1,4 @@
-FROM node:22-alpine AS builder
+FROM node:26-alpine AS builder
 
 COPY . /build
 
@@ -8,7 +8,7 @@ RUN corepack enable && \
   yarn install --immutable && \
   yarn build
 
-FROM node:22-alpine AS app
+FROM node:26-alpine AS app
 
 WORKDIR /app
 
