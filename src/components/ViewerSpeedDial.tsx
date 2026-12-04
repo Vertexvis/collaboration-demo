@@ -81,7 +81,7 @@ export function ViewerSpeedDial({
     >
       <SpeedDialAction
         color="primary"
-        FabProps={{ color: "primary" }}
+        slotProps={{ fab: { color: "primary" } }}
         key="Add Pin"
         icon={
           <VertexIcon
@@ -89,14 +89,14 @@ export function ViewerSpeedDial({
             name="pin-line"
           />
         }
-        tooltipTitle="Add Pin"
+        title="Add Pin" // Tooltip title
         onClick={() => onClick()}
       />
       {actions.map((action) => (
         <SpeedDialAction
           key={action.name}
           icon={action.icon}
-          tooltipTitle={action.name}
+          title={action.name} // Tooltip title
           onClick={() => action.onClick()}
         />
       ))}

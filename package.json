@@ -8,7 +8,7 @@
     "@emotion/server": "^11.11.0",
     "@emotion/styled": "^11.14.1",
     "@mui/icons-material": "^9.6.0",
-    "@mui/material": "^7.3.11",
+    "@mui/material": "^9.6.0",
     "@react-hook/mouse-position": "^4.1.3",
     "@react-hook/throttle": "^2.2.0",
     "@vertexvis/api-client-node": "^0.44.0",
