@@ -5,6 +5,7 @@ import ZoomOutMapOutlined from "@mui/icons-material/ZoomOutMapOutlined";
 import SpeedDial from "@mui/material/SpeedDial";
 import SpeedDialAction from "@mui/material/SpeedDialAction";
 import { VertexIcon } from "@vertexvis/ui-react";
+import React from "react";
 import * as Y from "yjs";
 
 import { ActionProps, AnimationDurationMs } from "./Viewer";
@@ -33,7 +34,7 @@ export function ViewerSpeedDial({
   const actions: ActionProps[] = [
     {
       icon: <ZoomOutMapOutlined />,
-      name: "Fit all",
+      name: "Fit All",
       onClick: () => fitAll(),
     },
   ];
