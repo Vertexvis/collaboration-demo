@@ -8,7 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v6
-        with: { node-version: 22.x }
+        with: { node-version: 26.x }
       - name: Build
         run: |
           corepack enable
